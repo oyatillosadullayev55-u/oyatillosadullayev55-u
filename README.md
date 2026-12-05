@@ -1,89 +1,150 @@
 <div align="center">
 
-# Hi, I'm Oyatillo 👋
+# Oyatillo Sa'dullayev
 
-**Flutter Developer · Mobile App Developer**
+### Flutter Engineer · Mobile & Full-stack · Uzbekistan 🇺🇿
 
-I build cross-platform mobile apps with Flutter & Dart — from games and utilities to API-driven products.
+I build production-ready mobile apps with **Flutter** — from the first screen to the store release —
+and connect them to real backends and **AI**.
 
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](https://dart.dev)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com)
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-oyatillosadullayev55--u.github.io-54C5F8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://oyatillosadullayev55-u.github.io/)
+[![Telegram](https://img.shields.io/badge/Telegram-@Oyatillo__4349-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Oyatillo_4349)
+[![Instagram](https://img.shields.io/badge/Instagram-@oyatillo__4349-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/oyatillo_4349)
 
-[![Telegram](https://img.shields.io/badge/Telegram-@Oyatillo__4349-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Oyatillo_4349)
-[![GitHub](https://img.shields.io/badge/GitHub-oyatillosadullayev55--u-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/oyatillosadullayev55-u)
+![Open to work](https://img.shields.io/badge/status-open%20to%20freelance%20%26%20internships-2EA44F?style=flat-square)
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+### 👨‍💻 About me
 
-Flutter developer from Uzbekistan. I enjoy turning ideas into clean, fast mobile experiences and keep pushing my skills through independent projects — games, apps and UI experiments.
-
-- 📱 Building cross-platform apps with **Flutter & Dart**
-- 🔌 Working with **REST APIs**, **Firebase** and local storage
-- 🎨 Exploring custom UI, animations and game rendering
-- 🎓 Open to **internship opportunities** and collaboration on Flutter projects
-
----
-
-## ⭐ Featured projects
-
-### 🐍 [Snake Neon Ultimate Pro](https://github.com/oyatillosadullayev55-u/ilon-o-yini)
-
-A neon-styled Snake game with a custom-painted, continuously rendered snake and smooth movement. Includes **5 game modes** (Classic, Endless, Time Attack, Obstacle, Survival), a skin shop, XP/level system, particle effects and local statistics.
-
-`Flutter` `Dart` `CustomPainter` `shared_preferences`
-
-### 💱 [Valyuta Kursi](https://github.com/oyatillosadullayev55-u/valyuta-kursi)
-
-Currency rates app with official **CBU** exchange rates and **CoinGecko** crypto prices. Caches data locally for offline use and keeps the last rates available.
-
-`Flutter` `REST API` `shared_preferences`
-
-### 🎓 [EduCenter](https://github.com/oyatillosadullayev55-u/EduCenter)
-
-Education center management app with role-based experiences for **admin, teachers and students** — login, separate dashboards and shared app state.
-
-`Flutter` `Dart` `State management`
-
-### 🌤️ [Ob-Havo](https://github.com/oyatillosadullayev55-u/ob-havo)
-
-Weather app powered by the **Open-Meteo** API: current conditions and forecast, city search, geolocation and saved cities.
-
-`Flutter` `Open-Meteo API` `Geolocation` `Local storage`
+- 📱 **Flutter & Dart** — clean architecture, Riverpod / BLoC, smooth 60 fps UI
+- ☁️ **Backends** — Firebase, Supabase, REST APIs; NestJS and FastAPI on the server
+- 🤖 **AI integration** — Claude AI, RAG, Telegram bots for real businesses
+- 🎮 **Games & graphics** — CustomPainter, Flutter games, Unity 6
+- 🇺🇿 I share Flutter tips in Uzbek on [Instagram](https://instagram.com/oyatillo_4349) and [Telegram](https://t.me/Oyatillo_blog_06_23)
 
 ---
 
-## 📱 More projects
+### ⭐ Featured projects
 
-| Project | Description | Stack |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎓 [AI National Certificate](https://github.com/oyatillosadullayev55-u/ai-national-certificate)
+Exam-prep platform on **4 platforms**: Flutter app for students, AI service that analyses answers and gives personal advice, React admin panel.
+
+`Flutter` `NestJS` `FastAPI` `Claude AI` `React`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🍔 [FoodGO](https://github.com/oyatillosadullayev55-u/FoodGO)
+Food delivery app: restaurants, menu, cart, checkout and order history.
+
+`Flutter` `Riverpod` `Supabase` `Clean Architecture`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 💱 [Valyuta Kursi](https://github.com/oyatillosadullayev55-u/valyuta-kursi-app) · [**Live demo ↗**](https://oyatillosadullayev55-u.github.io/valyuta-kursi-web/)
+Central Bank exchange rates, converter, wallet and crypto prices with an offline-first cache. Mobile app + web version.
+
+`Flutter` `REST` `Offline-first`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🤖 [AI Sales Agent](https://github.com/oyatillosadullayev55-u/ai-sales-agent)
+Multi-tenant AI sales SaaS for Uzbek businesses: answers customers from the product catalog via Telegram bot and a website chat widget.
+
+`FastAPI` `RAG` `Telegram` `Multi-tenant`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎙️ [J.A.R.V.I.S.](https://github.com/oyatillosadullayev55-u/jarvis-ai)
+Voice AI assistant that speaks Uzbek, powered by Claude.
+
+`Python` `Claude AI` `Voice`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🐍 [Snake Neon Ultimate](https://github.com/oyatillosadullayev55-u/ilon-o-yini)
+Neon Snake game drawn with CustomPainter: 5 game modes, skin shop, XP system and particle effects.
+
+`Flutter` `CustomPainter` `Game loop`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+
+<br>
+
+| Project | What it is | Stack |
 | --- | --- | --- |
-| 🍔 [FoodGO](https://github.com/oyatillosadullayev55-u/FoodGO) | Food delivery app with restaurants, menu, cart, checkout and orders. 🚧 In development. | Flutter · Riverpod · Supabase |
-| 💬 [Chat](https://github.com/oyatillosadullayev55-u/chat) | Real-time chat with Firebase Auth & Firestore, image/file sharing and local notifications. | Flutter · Firebase |
-| 🎨 [Animation Playground](https://github.com/oyatillosadullayev55-u/Animation_2) | Implicit vs explicit animations with built-in and custom bounce implementations. | Flutter · AnimationController |
-| 🧠 [Flutter Quiz](https://github.com/oyatillosadullayev55-u/Flutter-quiz) | Quiz app organized by modules and topics, with progress saved locally. | Flutter · shared_preferences |
-| 🚶 [Steps](https://github.com/oyatillosadullayev55-u/Steps) | Daily walking distance tracker with geolocation, history and statistics. | Flutter · geolocator |
-| 🎵 [Music Player](https://github.com/oyatillosadullayev55-u/Musiqa-pleyer-ilovasi) | Music player with a library, playback controls, favorites and a YouTube page. | Flutter · Dart |
-| 🧮 [Kamkulator](https://github.com/oyatillosadullayev55-u/Kamkulator) | Calculator app with a custom keypad/display and separated calculation logic. | Flutter · Dart |
-| 🛋️ [Onlayn Shop](https://github.com/oyatillosadullayev55-u/onlain-shop) | Furniture catalog and shopping UI built with Flutter. | Flutter · UI |
-| 💬 [Onlayn Chat](https://github.com/oyatillosadullayev55-u/onlain-chat) | Chat interface with a chat list, message bubbles and avatars. | Flutter · UI |
+| ⚽ [Football Legends](https://github.com/oyatillosadullayev55-u/fodball-apk) | 3D football game based on a Figma design | Unity 6 · C# |
+| 🦸 [Super Adventure](https://github.com/oyatillosadullayev55-u/Qahramon-Sarguzashti) · [play ↗](https://oyatillosadullayev55-u.github.io/Qahramon-Sarguzashti/) | Platformer game with sound, records and stats | Flutter |
+| 🛒 [E-commerce](https://github.com/oyatillosadullayev55-u/ecommerce_app) | Online shop app on a REST API | Flutter |
+| 💬 [Chat](https://github.com/oyatillosadullayev55-u/chat) | Real-time chat: auth, Firestore messages, notifications | Flutter · Firebase |
+| 🧑‍🏫 [UstozAI](https://github.com/oyatillosadullayev55-u/ustoz_ai_bot) | Uzbek-language education Telegram bot | Python · aiogram 3 |
+| 🛍️ [SMM bot](https://github.com/oyatillosadullayev55-u/smm-bot) | SMM marketplace bot: catalog, balance, payments, admin panel | Python |
+| 🏫 [EduCenter](https://github.com/oyatillosadullayev55-u/EduCenter) | Education center app with admin, teacher and student dashboards | JavaScript |
+| 🌤️ [Ob-havo](https://github.com/oyatillosadullayev55-u/ob-havo) | Weather: Open-Meteo forecast, city search, geolocation | Flutter |
+| 🍎 [Meva Market](https://github.com/oyatillosadullayev55-u/Meva-market) | Fruit market: catalog, cart, profile, localization | Flutter · go_router |
+| 🧠 [Flutter Quiz](https://github.com/oyatillosadullayev55-u/Flutter-quiz) | Quiz by modules and topics with saved progress | Flutter |
+
+</details>
 
 ---
 
-## 📫 Contact
+### 🛠️ Tech stack
 
-- Telegram: [@Oyatillo_4349](https://t.me/Oyatillo_4349)
-- GitHub: [oyatillosadullayev55-u](https://github.com/oyatillosadullayev55-u)
+**Mobile**
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-00B4AB?style=flat-square&logo=dart&logoColor=white)
+![BLoC](https://img.shields.io/badge/BLoC-1389FD?style=flat-square&logo=dart&logoColor=white)
 
-I'm open to internship opportunities and collaboration on Flutter projects.
+**Backend & data**
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**AI & bots**
+![Claude](https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+
+**Web, games & tools**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Unity](https://img.shields.io/badge/Unity%206-000000?style=flat-square&logo=unity&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+---
+
+### 💼 Work with me
+
+I take on **mobile apps, websites, Telegram bots** and fixes for existing projects.
+Services, starting prices and process → [**portfolio**](https://oyatillosadullayev55-u.github.io/#services)
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=oyatillosadullayev55-u&show_icons=true&hide_border=true&hide_title=true&theme=tokyonight)
-
-Thanks for visiting — feel free to ⭐ a project you like!
+**Have an idea?** Write me on [Telegram](https://t.me/Oyatillo_4349) — I usually reply within 24 hours.
 
 </div>
