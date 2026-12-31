@@ -22,13 +22,15 @@ Each app starts with its own routes and shares a common Flutter core. Supabase R
 
 ## Selected projects
 
+Setup instructions, tests and implementation notes are available in Uzbek for [Valyuta Kursi](https://github.com/oyatillosadullayev55-u/valyuta-kursi-app#readme), [Ob-havo](https://github.com/oyatillosadullayev55-u/ob-havo#readme), [Meva Market](https://github.com/oyatillosadullayev55-u/Meva-market#readme) and [Football Legends](https://github.com/oyatillosadullayev55-u/fodball-apk#readme).
+
 | Project | What to look for |
 | :--- | :--- |
 | [Ob-havo](https://github.com/oyatillosadullayev55-u/ob-havo) | The [weather controller](https://github.com/oyatillosadullayev55-u/ob-havo/blob/main/lib/controllers/weather_controller.dart) loads the last forecast from storage and ignores late responses when a user switches cities. |
 | [Valyuta Kursi](https://github.com/oyatillosadullayev55-u/valyuta-kursi-app) | A Flutter currency converter that shows cached rates while fetching fresh data from the Central Bank of Uzbekistan. [Try the web version](https://oyatillosadullayev55-u.github.io/valyuta-kursi-web/) |
 | [AI Sales Agent](https://github.com/oyatillosadullayev55-u/ai-sales-agent) | A FastAPI backend for Telegram and web chat. Customers can ask about stock and prices, place an order or switch to a human operator. |
 | [Snake 3D Neon](https://github.com/oyatillosadullayev55-u/ilon-o-yini) | A [Dart renderer](https://github.com/oyatillosadullayev55-u/ilon-o-yini/blob/main/lib/render3d/scene3d.dart) projects 3D points onto a 2D canvas and sorts objects by depth. |
-| [Meva Market](https://github.com/oyatillosadullayev55-u/Meva-market) | A Flutter storefront prototype in Uzbek, Russian and English. The [cart](https://github.com/oyatillosadullayev55-u/Meva-market/blob/main/lib/screens/main_container_screen.dart) lives in memory and checkout is simulated. |
+| [Meva Market](https://github.com/oyatillosadullayev55-u/Meva-market) | A Flutter storefront prototype in Uzbek, Russian and English. The [basket](https://github.com/oyatillosadullayev55-u/Meva-market/blob/main/lib/services/basket_store.dart) and favorites persist locally. Checkout runs in demo mode by default, with an optional [Python and SQLite order API](https://github.com/oyatillosadullayev55-u/Meva-market/blob/main/backend/orders.py). |
 
 <details>
 <summary>More projects by topic</summary>
